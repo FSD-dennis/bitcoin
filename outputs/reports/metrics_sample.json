@@ -1,0 +1,21 @@
+{
+  "run_label": "sample",
+  "train_rows": 2527,
+  "test_rows": 1095,
+  "random_forest": {
+    "accuracy": 0.5223744292237443,
+    "precision": 0.5502318392581144,
+    "recall": 0.6054421768707483,
+    "f1": 0.5765182186234817,
+    "total_return": 6.6260696603206295,
+    "roc_auc": 0.49935595539991146
+  },
+  "buy_and_hold": {
+    "accuracy": 0.536986301369863,
+    "precision": 0.536986301369863,
+    "recall": 1.0,
+    "f1": 0.6987522281639929,
+    "total_return": 21.56525951004185,
+    "roc_auc": 0.5
+  }
+}
